@@ -93,6 +93,13 @@ li {
   color: var(--fg);
 }
 
+.slogan {
+  margin: 0 0 14px;
+  color: var(--accent);
+  font-size: 21px;
+  font-weight: 650;
+}
+
 .lead {
   color: var(--muted);
   font-size: 19px;
